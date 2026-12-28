@@ -1,7 +1,7 @@
 /* ===================================================================== 
    03. AND, OR, NOT  
    Combine conditions. AND = all true, OR = any true, NOT = opposite. Use brackets when you mix AND with OR 
-   Class questions : 10 (Simple, Medium, Complex)
+   Class questions : 10 (Simple, Medium, Complex) 
    Homework        : 20 (5 Simple, 10 Medium, 5 Complex)
    Write your query below each question. 
    ===================================================================== */
