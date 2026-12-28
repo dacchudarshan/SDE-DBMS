@@ -16,7 +16,7 @@ GO
 -- Q1. [Simple] Hostel allocation: show the female students from Bengaluru.
 --     Show FirstName, LastName and City.
 --     Table: Students
-SELECT FirstName, LastName, City, gender from Students
+SELECT FirstName, LastName, City, gender from Students 
 where gender = 'f' and city = 'Bengaluru'
 
 -- Q2. [Simple] Show the students from Kolkata or Delhi. Show FirstName, LastName and City.
