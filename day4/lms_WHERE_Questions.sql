@@ -5,7 +5,7 @@
    Homework        : 20 (5 Simple, 10 Medium, 5 Complex) 
    Write your query below each question. 
    ===================================================================== */
-
+ 
 USE lms;
 GO 
 
