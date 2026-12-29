@@ -2,7 +2,7 @@
    02. WHERE
    One condition per query: =  <>  >  <  >=  <=  BETWEEN  IN  LIKE  IS NULL  IS NOT NULL
    Class questions : 10 (Simple, Medium, Complex)
-   Homework        : 20 (5 Simple, 10 Medium, 5 Complex)
+   Homework        : 20 (5 Simple, 10 Medium, 5 Complex) 
    Write your query below each question. 
    ===================================================================== */
 
