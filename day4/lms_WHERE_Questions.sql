@@ -10,7 +10,7 @@ USE lms;
 GO 
 
 /* ---------------------------------------------------------------------
-   CLASS QUESTIONS
+   CLASS QUESTIONS 
    --------------------------------------------------------------------- */
 
 -- Q1. [Simple] The Chennai alumni association wants a list of students from Chennai.
