@@ -16,7 +16,7 @@ GO
 -- Q1. [Simple] The Chennai alumni association wants a list of students from Chennai.
 --     Show FirstName, LastName and City.
 --     Table: Students
-select firstname, lastname, city from Students where city = 'chennai'
+select firstname, lastname, city from Students where city = 'chennai' 
 
 
 -- Q2. [Simple] The accounts office wants to call every Inactive student.
