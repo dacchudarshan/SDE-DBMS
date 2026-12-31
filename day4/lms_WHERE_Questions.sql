@@ -68,7 +68,7 @@ where Phone is null
 --     Table: Students
 select FirstName, FeesPaid, FeesPaid/2 as FeesPerSemester from students
 where FeesPaid / 2 > 100000;
-
+ 
 -- Q10. [Complex] Show the students whose first name has exactly 5 letters and starts with S
 --      (for example: Sneha, Suhas). Show FirstName and LastName.
 --      Table: Students
