@@ -11,7 +11,7 @@ GO
 
 /* ---------------------------------------------------------------------
    CLASS QUESTIONS 
-   --------------------------------------------------------------------- */
+   --------------------------------------------------------------------- */  
 
 -- Q1. [Simple] The Chennai alumni association wants a list of students from Chennai.
 --     Show FirstName, LastName and City.
